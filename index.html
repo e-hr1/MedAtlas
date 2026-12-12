@@ -5,17 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MedAtlas | الموسوعة التعليمية للأجهزة الطبية</title>
 
-    <!-- SEO -->
-    <meta name="description" content="MedAtlas هي الموسوعة التعليمية الشاملة للأجهزة الطبية، تقدم معلومات دقيقة ومفصلة لطلاب الهندسة الطبية والفنيين." />
-    <meta name="keywords" content="أجهزة طبية, هندسة طبية, MedAtlas, موسوعة الأجهزة, صيانة أجهزة طبية, تعليم طبي, تطبيق طبي" />
-    <meta name="robots" content="index, follow" />
-    <link rel="icon" type="image/png" href="https://play-lh.googleusercontent.com/VTy4fFVwqdQRyLH1MWk2HhPRFDOq06Q7NRJQGUtcfz4P78r9XzS9kbUIcDfuUs0kTmZZvI2Le1nHNXsWwLn7KUc" />
+    <!-- SEO: Search engines -->
+    <title>MedAtlas | موسوعة الأجهزة الطبية الشاملة | Medical Devices Encyclopedia</title>
+    <meta name="description" content="اكتشف MedAtlas، موسوعة تعليمية للأجهزة الطبية والهندسة الطبية الحيوية. تعرّف على 82 جهازًا طبيًا ضمن 11 قسمًا، ومبدأ العمل والمكونات والمواصفات الفنية.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="MedAtlas">
+    <meta name="application-name" content="MedAtlas">
+    <meta name="keywords" content="MedAtlas, الأجهزة الطبية, موسوعة الأجهزة الطبية, الهندسة الطبية الحيوية, Medical Devices Encyclopedia, Medical Equipment Reference, Biomedical Engineering">
+    <link rel="canonical" href="https://meatlas1.vercel.app/">
+    <link rel="icon" type="image/png" href="https://play-lh.googleusercontent.com/VTy4fFVwqdQRyLH1MWk2HhPRFDOq06Q7NRJQGUtcfz4P78r9XzS9kbUIcDfuUs0kTmZZvI2Le1nHNXsWwLn7KUc">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="MedAtlas | الموسوعة التعليمية للأجهزة الطبية" />
-    <meta property="og:description" content="الموسوعة التعليمية الشاملة للأجهزة الطبية." />
-    <meta property="og:image" content="https://play-lh.googleusercontent.com/VTy4fFVwqdQRyLH1MWk2HhPRFDOq06Q7NRJQGUtcfz4P78r9XzS9kbUIcDfuUs0kTmZZvI2Le1nHNXsWwLn7KUc" />
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MedAtlas">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:title" content="MedAtlas | موسوعة الأجهزة الطبية الشاملة">
+    <meta property="og:description" content="مرجع تعليمي للأجهزة الطبية والهندسة الطبية الحيوية، يضم 82 جهازًا طبيًا موزعة على 11 قسمًا.">
+    <meta property="og:url" content="https://meatlas1.vercel.app/">
+    <meta property="og:image" content="https://play-lh.googleusercontent.com/VTy4fFVwqdQRyLH1MWk2HhPRFDOq06Q7NRJQGUtcfz4P78r9XzS9kbUIcDfuUs0kTmZZvI2Le1nHNXsWwLn7KUc">
+    <meta property="og:image:alt" content="MedAtlas medical devices encyclopedia app icon">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MedAtlas | Medical Devices Encyclopedia">
+    <meta name="twitter:description" content="Explore medical devices, working principles, components, technical specifications and hospital departments.">
+    <meta name="twitter:image" content="https://play-lh.googleusercontent.com/VTy4fFVwqdQRyLH1MWk2HhPRFDOq06Q7NRJQGUtcfz4P78r9XzS9kbUIcDfuUs0kTmZZvI2Le1nHNXsWwLn7KUc">
+    <meta name="theme-color" content="#3b82f6">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "MedAtlas",
+      "alternateName": ["موسوعة الأجهزة الطبية", "Medical Equipment Encyclopedia", "Medical Devices Reference"],
+      "description": "An educational medical devices encyclopedia covering medical equipment, working principles, components, technical specifications and hospital departments.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Android, Web",
+      "inLanguage": ["ar", "en"],
+      "isAccessibleForFree": true,
+      "url": "https://meatlas1.vercel.app/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.my.ElectroPro2024",
+      "image": "https://play-lh.googleusercontent.com/VTy4fFVwqdQRyLH1MWk2HhPRFDOq06Q7NRJQGUtcfz4P78r9XzS9kbUIcDfuUs0kTmZZvI2Le1nHNXsWwLn7KUc"
+    }
+    </script>
 
     <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -622,6 +653,11 @@
             line-height: 1.8;
         }
 
+        .seo-copy [lang="en"] {
+            direction: ltr;
+            text-align: left;
+        }
+
         /* Feature grid */
         .feature-card {
             background: var(--glass-bg);
@@ -946,6 +982,19 @@
                     <h2 class="card-title" id="overview-title">عن التطبيق</h2>
                 </div>
                 <p class="card-text" id="overview-text">MedAtlas هي موسوعة تعليمية شاملة للأجهزة الطبية، تهدف إلى توفير معلومات دقيقة ومفصلة للطلاب والفنيين والمهندسين الطبيين. يحتوي التطبيق على 82 جهازاً طبياً موزعة على 11 قسماً رئيسياً، مع شرح تفصيلي لكل جهاز يشمل الاسم، الوصف، مبدأ العمل، المكونات الداخلية، المواصفات الفنية، والأعطال الشائعة. جميع البيانات مدمجة داخل التطبيق ويمكن استخدامها دون اتصال بالإنترنت.</p>
+            </div>
+
+            <div class="cv-card seo-copy" aria-labelledby="seo-heading">
+                <div class="card-header">
+                    <i class="fas fa-book-medical" aria-hidden="true"></i>
+                    <h2 class="card-title" id="seo-heading">موسوعة الأجهزة الطبية | Medical Devices Reference</h2>
+                </div>
+                <p class="card-text" lang="ar">
+                    MedAtlas موسوعة تعليمية متخصصة في الأجهزة الطبية والهندسة الطبية الحيوية. تقدم مرجعًا للتعرّف على الأجهزة المستخدمة في المستشفيات، مع معلومات عن مبدأ العمل والمكونات الداخلية والمواصفات الفنية والأقسام الطبية المختلفة.
+                </p>
+                <p class="card-text" lang="en" dir="ltr" style="margin-top: 10px; text-align: left;">
+                    MedAtlas is a medical equipment encyclopedia and medical devices reference for biomedical engineering students, technicians, and healthcare professionals. Explore hospital equipment, working principles, internal components, technical specifications, and medical departments.
+                </p>
             </div>
 
             <div class="cv-card">
